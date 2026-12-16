@@ -22,5 +22,5 @@ runs:
       if: runner.os == 'Linux' || runner.os == 'macOS'
       run: |
         echo "::group::Install extra optional main PDL deps (via cpanm)"
-        cpanm -n Term::ReadLine::Gnu Inline::C || cat ~/.cpanm/build.log
+        cpanm -n Term::ReadLine::Gnu Inline::C Astro::FITS::Header || cat ~/.cpanm/build.log
         echo "::endgroup::"
